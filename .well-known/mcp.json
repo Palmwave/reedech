@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "name": "reedech-dj-sax",
+  "title": "Reedech DJ Sax — Live Sax Experience",
+  "description": "Curadoria musical exclusiva com DJ e saxofone ao vivo para casamentos, hotéis de luxo, sunsets e eventos corporativos.",
+  "server_card_url": "https://reedech.com/.well-known/mcp/server-card.json",
+  "documentation_url": "https://reedech.com/llms.txt"
+}

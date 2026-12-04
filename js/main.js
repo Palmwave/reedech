@@ -1,6 +1,8 @@
 (() => {
   'use strict';
 
+  document.documentElement.classList.add('js-ready');
+
   const WHATSAPP_NUMBER = '5588993313286';
 
   /* ------------------------------------------------------------------------
@@ -40,13 +42,13 @@
     casamento: {
       tag: 'CERIMÔNIA & RECEPÇÃO',
       title: 'Emoção do cortejo à última música da pista',
-      desc: 'Do saxofone envolvente nas entradas da cerimônia até a transição sofisticada para o coquetel e a explosão da pista com DJ + sax ao vivo. Formações musicais completas disponíveis para cerimônias.',
+      desc: 'Do saxofone envolvente nas entradas da cerimônia até a explosão da pista com DJ + sax ao vivo.',
       items: [
         'Entradas de cerimônia personalizadas com saxofone',
         'Trilha elegante para recepção e jantar',
-        'Integração com outras formações musicais sob demanda',
+        'Integração com formações musicais sob demanda',
       ],
-      img: 'assets/images/sobre-rodrigo.jpg',
+      img: 'assets/images/sobre-rodrigo.webp',
       alt: 'Rodrigo tocando saxofone em ambiente acolhedor de recepção',
       cta: 'Consultar para Casamento',
       preset: 'Casamento Completo',
@@ -54,13 +56,13 @@
     baile: {
       tag: 'LIVE SAX EXPERIENCE',
       title: 'DJ e saxofone ao vivo comandando a pista',
-      desc: 'Uma leitura de pista vibrante que mistura discotecagem atualizada com intervenções de sax no meio dos convidados — elevando a energia sem perder a sofisticação.',
+      desc: 'Leitura de pista vibrante misturando discotecagem atualizada com intervenções de sax no meio dos convidados.',
       items: [
         'Discotecagem versátil alinhada ao estilo dos anfitriões',
         'Performance interativa com saxofone na pista de dança',
         'Parceria disponível para som, luz e painel de LED',
       ],
-      img: 'assets/images/hero-baile.jpg',
+      img: 'assets/images/hero-baile.webp',
       alt: 'Reedech DJ Sax animando a pista de dança em casamento com faíscas',
       cta: 'Consultar Live Sax Experience',
       preset: 'Festa Privativa',
@@ -68,13 +70,13 @@
     sunset: {
       tag: 'SUNSETS & HOSPITALIDADE',
       title: 'Atmosfera exclusiva para pôr do sol e hotéis de luxo',
-      desc: 'Repertório refinado pensado para lounges, beach clubs, pousadas boutique e hotéis de alto padrão, acompanhando a luz do entardecer até a virada da noite.',
+      desc: 'Repertório refinado pensado para lounges, beach clubs, pousadas boutique e hotéis de alto padrão.',
       items: [
         'Curadoria orgânica: deep house, lounge, nu-disco e clássicos',
         'Presença visual elegante e volume calibrado para o espaço',
         'Experiência memorável para hóspedes e convidados VIP',
       ],
-      img: 'assets/images/sobre-rodrigo.jpg',
+      img: 'assets/images/sobre-rodrigo.webp',
       alt: 'Apresentação de saxofone em ambiente sofisticado',
       cta: 'Consultar para Sunset / Hotel',
       preset: 'Sunset / Hotel de Luxo',
@@ -82,13 +84,13 @@
     corporativo: {
       tag: 'CORPORATIVOS & PRIVATIVOS',
       title: 'Credibilidade e alto padrão para marcas e celebrações',
-      desc: 'Pontualidade, contrato claro e execução impecável para lançamentos, confraternizações executivas, jantares de gala e festas particulares exclusivas.',
+      desc: 'Pontualidade, contrato claro e execução impecável para lançamentos, jantares executivos e festas exclusivas.',
       items: [
         'Planejamento alinhado ao cronograma e protocolo do evento',
         'Contrato formal e atendimento dedicado Seg–Sex',
         'Opção de produção técnica completa com equipe parceira',
       ],
-      img: 'assets/images/agenda-fama.jpg',
+      img: 'assets/images/agenda-fama.webp',
       alt: 'Rodrigo Sax DJ em apresentação de evento exclusivo',
       cta: 'Consultar para Evento Corporativo',
       preset: 'Evento Corporativo',
@@ -148,7 +150,22 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. FAQ Accordion
+     3. Mobile "Ler história completa" Toggle
+     ------------------------------------------------------------------------ */
+  const toggleAboutBtn = document.getElementById('toggle-about');
+  const aboutMore = document.getElementById('about-more');
+
+  if (toggleAboutBtn && aboutMore) {
+    toggleAboutBtn.addEventListener('click', () => {
+      const expanded = toggleAboutBtn.getAttribute('aria-expanded') === 'true';
+      toggleAboutBtn.setAttribute('aria-expanded', String(!expanded));
+      aboutMore.classList.toggle('is-open', !expanded);
+      toggleAboutBtn.textContent = expanded ? 'Ler história completa +' : 'Mostrar menos −';
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     4. FAQ Accordion
      ------------------------------------------------------------------------ */
   document.querySelectorAll('.faq-question').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -162,7 +179,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     4. Lightbox for Original Client Feedback Prints
+     5. Lightbox for Original Client Feedback Prints
      ------------------------------------------------------------------------ */
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
@@ -204,7 +221,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     5. Dynamic WhatsApp Consultation Form
+     6. Dynamic WhatsApp Consultation Form
      ------------------------------------------------------------------------ */
   const waForm = document.getElementById('whatsapp-form');
   const formFeedback = document.getElementById('form-feedback');
@@ -255,143 +272,74 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Header Scroll State + Amber Club Video / Atmospheric Canvas
+     7. Header Scroll State + Reliable Mobile/Desktop Background Video
      ------------------------------------------------------------------------ */
   const siteHeader = document.querySelector('.site-header');
   if (siteHeader) {
+    let ticking = false;
     const syncHeader = () => {
       siteHeader.classList.toggle('is-scrolled', window.scrollY > 24);
+      ticking = false;
     };
     syncHeader();
-    window.addEventListener('scroll', syncHeader, { passive: true });
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(syncHeader);
+        }
+      },
+      { passive: true }
+    );
   }
 
   const heroVideo = document.getElementById('hero-video');
-  const amberCanvas = document.getElementById('hero-amber-canvas');
-  let stopCanvasLoop = null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if (amberCanvas) {
-    const ctx = amberCanvas.getContext('2d');
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let rafId = 0;
+  if (heroVideo && !reduceMotion) {
+    // Ensure strict mobile autoplay attributes for iOS Safari / Android Chrome / In-App Browsers
+    heroVideo.muted = true;
+    heroVideo.defaultMuted = true;
+    heroVideo.playsInline = true;
 
-    if (ctx) {
-      const bokeh = Array.from({ length: 28 }, (_, i) => ({
-        x: (i * 0.137) % 1,
-        y: (i * 0.293) % 1,
-        r: 18 + (i % 5) * 16,
-        speedX: ((i % 2 === 0 ? 1 : -1) * (0.00012 + (i % 4) * 0.00005)),
-        speedY: -0.00008 - (i % 3) * 0.00004,
-        alpha: 0.06 + (i % 4) * 0.035,
-      }));
-
-      const resize = () => {
-        const rect = amberCanvas.getBoundingClientRect();
-        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-        amberCanvas.width = Math.max(1, Math.floor(rect.width * dpr));
-        amberCanvas.height = Math.max(1, Math.floor(rect.height * dpr));
-      };
-
-      const drawBeam = (w, h, originX, angle, widthTop, widthBottom, alpha) => {
-        ctx.save();
-        ctx.translate(originX, -20);
-        ctx.rotate(angle);
-        const grad = ctx.createLinearGradient(0, 0, 0, h * 1.25);
-        grad.addColorStop(0, `rgba(255, 190, 92, ${alpha})`);
-        grad.addColorStop(0.45, `rgba(229, 140, 36, ${alpha * 0.55})`);
-        grad.addColorStop(1, 'rgba(229, 140, 36, 0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.moveTo(-widthTop, 0);
-        ctx.lineTo(widthTop, 0);
-        ctx.lineTo(widthBottom, h * 1.25);
-        ctx.lineTo(-widthBottom, h * 1.25);
-        ctx.closePath();
-        ctx.fill();
-        ctx.restore();
-      };
-
-      const renderFrame = (time) => {
-        const w = amberCanvas.width;
-        const h = amberCanvas.height;
-        const t = time * 0.001;
-
-        ctx.clearRect(0, 0, w, h);
-
-        // Ambient amber club haze
-        const haze = ctx.createRadialGradient(w * 0.68, h * 0.35, 10, w * 0.65, h * 0.4, w * 0.75);
-        haze.addColorStop(0, 'rgba(255, 174, 66, 0.24)');
-        haze.addColorStop(0.5, 'rgba(184, 96, 18, 0.12)');
-        haze.addColorStop(1, 'rgba(8, 8, 10, 0)');
-        ctx.fillStyle = haze;
-        ctx.fillRect(0, 0, w, h);
-
-        // Sweeping volumetric club spotlights
-        ctx.globalCompositeOperation = 'lighter';
-        drawBeam(w, h, w * 0.32, Math.sin(t * 0.38) * 0.32 + 0.14, 18, w * 0.19, 0.18);
-        drawBeam(w, h, w * 0.64, Math.cos(t * 0.31) * 0.28 - 0.12, 22, w * 0.22, 0.22);
-        drawBeam(w, h, w * 0.86, Math.sin(t * 0.44 + 1.2) * 0.25 - 0.26, 16, w * 0.16, 0.16);
-
-        // Warm amber bokeh flares
-        bokeh.forEach((b, idx) => {
-          if (!prefersReducedMotion) {
-            b.x = (b.x + b.speedX + 1) % 1;
-            b.y = (b.y + b.speedY + 1) % 1;
-          }
-          const pulse = 0.78 + 0.22 * Math.sin(t * 1.4 + idx);
-          const bx = b.x * w;
-          const by = b.y * h;
-          const g = ctx.createRadialGradient(bx, by, 0, bx, by, b.r);
-          g.addColorStop(0, `rgba(255, 200, 110, ${b.alpha * pulse})`);
-          g.addColorStop(0.55, `rgba(229, 140, 36, ${b.alpha * 0.45 * pulse})`);
-          g.addColorStop(1, 'rgba(229, 140, 36, 0)');
-          ctx.fillStyle = g;
-          ctx.beginPath();
-          ctx.arc(bx, by, b.r, 0, Math.PI * 2);
-          ctx.fill();
-        });
-
-        ctx.globalCompositeOperation = 'source-over';
-        if (!prefersReducedMotion) {
-          rafId = requestAnimationFrame(renderFrame);
-        }
-      };
-
-      resize();
-      window.addEventListener('resize', resize, { passive: true });
-      rafId = requestAnimationFrame(renderFrame);
-
-      stopCanvasLoop = () => {
-        if (rafId) cancelAnimationFrame(rafId);
-        window.removeEventListener('resize', resize);
-      };
-    }
-  }
-
-  if (heroVideo) {
-    const activateVideo = () => {
+    const markReady = () => {
       heroVideo.classList.add('is-ready');
-      if (amberCanvas) amberCanvas.classList.add('is-hidden');
-      if (stopCanvasLoop) stopCanvasLoop();
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        heroVideo.pause();
+    };
+
+    heroVideo.addEventListener('playing', markReady, { once: true });
+    heroVideo.addEventListener('canplay', markReady, { once: true });
+
+    const tryPlay = () => {
+      const p = heroVideo.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          // Retry once on first user interaction (e.g. iOS Low Power Mode / In-App Browser)
+          const unlock = () => {
+            heroVideo.muted = true;
+            heroVideo.play().catch(() => {});
+          };
+          window.addEventListener('touchstart', unlock, { once: true, passive: true });
+          window.addEventListener('scroll', unlock, { once: true, passive: true });
+        });
       }
     };
 
-    heroVideo.addEventListener('loadeddata', activateVideo, { once: true });
-    heroVideo.addEventListener('playing', activateVideo, { once: true });
     if (heroVideo.readyState >= 2) {
-      activateVideo();
+      markReady();
+      tryPlay();
+    } else {
+      window.addEventListener('load', tryPlay, { once: true });
+      tryPlay();
     }
   }
 
   /* ------------------------------------------------------------------------
-     7. Smooth Back-to-Top Links, Scroll Reveal & Current Year
+     8. Smooth Back-to-Top Links, Scroll Reveal & Current Year
      ------------------------------------------------------------------------ */
   document.querySelectorAll('a[href="#topo"]').forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollTo({
         top: 0,
         behavior: reduceMotion ? 'auto' : 'smooth',
@@ -408,7 +356,7 @@
   }
 
   const reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !reduceMotion) {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -418,10 +366,62 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -48px 0px' }
     );
     reveals.forEach((el) => observer.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  /* ------------------------------------------------------------------------
+     9. WebMCP Agent Interaction Registration (navigator.modelContext)
+     ------------------------------------------------------------------------ */
+  if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+    try {
+      navigator.modelContext.registerTool({
+        name: 'get_service_catalog',
+        description: 'Retorna formatos musicais, política de exclusividade e contatos oficiais da Reedech DJ Sax.',
+        inputSchema: { type: 'object', properties: {} },
+        execute: async () => ({
+          brand: 'Reedech DJ Sax',
+          artist: 'Rodrigo Santos (Rodrigo Sax DJ)',
+          phone: '+5588993313286',
+          whatsapp: 'https://api.whatsapp.com/send?phone=5588993313286',
+          hours: 'Segunda a Sexta, 08:00 às 17:30',
+          exclusivity: 'Apenas 1 evento por dia',
+          formats: Object.values(FORMATS).map((f) => ({ title: f.title, summary: f.desc })),
+        }),
+      });
+
+      navigator.modelContext.registerTool({
+        name: 'request_event_quote',
+        description: 'Gera link de atendimento direto via WhatsApp para orçamento de evento com a Reedech DJ Sax.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            nome: { type: 'string' },
+            tipo: { type: 'string' },
+            data: { type: 'string' },
+            formato: { type: 'string' },
+            local: { type: 'string' },
+          },
+          required: ['nome'],
+        },
+        execute: async (input) => {
+          const msg = [
+            'Olá Rodrigo! Consulta via agente no site Reedech DJ Sax:',
+            `• Nome: ${input.nome}`,
+            `• Evento: ${input.tipo || 'Casamento Completo'}`,
+            `• Data: ${input.data || 'A definir'}`,
+            `• Formato: ${input.formato || 'DJ + Saxofone ao Vivo'}`,
+            `• Local: ${input.local || 'A definir'}`,
+          ].join('\n');
+          const whatsappUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(msg)}`;
+          return { whatsappUrl };
+        },
+      });
+    } catch (_) {
+      // Ignore if browser implements an earlier WebMCP draft signature
+    }
   }
 })();

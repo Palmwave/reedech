@@ -6,8 +6,16 @@
   <title>Reedech DJ Sax — Live Sax Experience | Casamentos e Eventos Exclusivos</title>
   <meta name="description" content="Reedech DJ Sax por Rodrigo Santos: mais de 13 anos transformando casamentos, hotéis de luxo, sunsets e eventos corporativos em experiências musicais únicas com DJ e saxofone ao vivo.">
   <meta name="theme-color" content="#08080A">
-  <link rel="icon" type="image/png" href="assets/images/logo-rodrigo.png">
+
+  <!-- Minimalist Saxophone Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon-sax.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+
   <link rel="canonical" href="https://reedech.com/">
+  <link rel="alternate" type="text/markdown" href="https://reedech.com/index.md" title="Reedech DJ Sax (Markdown)">
+  <link rel="llms-txt" href="https://reedech.com/llms.txt">
+  <link rel="mcp-server-card" href="https://reedech.com/.well-known/mcp/server-card.json">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://reedech.com/">
@@ -15,10 +23,161 @@
   <meta property="og:description" content="Transforme o seu momento em uma experiência única. Curadoria musical exclusiva com DJ e saxofone ao vivo para casamentos e eventos de alto padrão.">
   <meta property="og:image" content="https://reedech.com/assets/images/hero-baile.jpg">
 
+  <!-- Structured Data (JSON-LD: Organization, EntertainmentBusiness, WebSite, Service, FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["EntertainmentBusiness", "LocalBusiness", "Organization"],
+        "@id": "https://reedech.com/#organization",
+        "name": "Reedech DJ Sax",
+        "alternateName": "Rodrigo Sax DJ",
+        "url": "https://reedech.com/",
+        "logo": "https://reedech.com/assets/images/reedech-logo-branco.webp",
+        "image": "https://reedech.com/assets/images/hero-baile.jpg",
+        "description": "Mais de 13 anos transformando casamentos, cerimônias, hotéis de luxo, sunsets e eventos corporativos em experiências musicais únicas com DJ e saxofone ao vivo.",
+        "telephone": "+55-88-99331-3286",
+        "priceRange": "$$$",
+        "founder": {
+          "@type": "Person",
+          "name": "Rodrigo Santos",
+          "alternateName": "Rodrigo Sax DJ",
+          "jobTitle": "Saxofonista e DJ de Eventos"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "CE",
+          "addressCountry": "BR"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "17:30"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+55-88-99331-3286",
+          "contactType": "sales",
+          "availableLanguage": ["Portuguese"]
+        },
+        "sameAs": [
+          "https://www.instagram.com/rodrigosax_/",
+          "https://www.youtube.com/@rodrigosantossaxofonista",
+          "https://www.facebook.com/rodrigo.santos.316907"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Formatos Musicais Reedech DJ Sax",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Casamentos e Cerimônias (Saxofone + DJ)",
+                "description": "Entradas de cerimônia personalizadas com saxofone, recepção acústica e festa com DJ + Sax ao vivo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Live Sax Experience (Pista)",
+                "description": "Discotecagem de alto padrão com intervenções interativas de saxofone ao vivo na pista."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Sunsets, Hotéis de Luxo e Eventos Corporativos",
+                "description": "Curadoria musical exclusiva com opção de estrutura completa de som, iluminação, painel de LED e palco."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://reedech.com/#website",
+        "url": "https://reedech.com/",
+        "name": "Reedech DJ Sax",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://reedech.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://reedech.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Com quanto tempo de antecedência devo entrar em contato?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O ideal é o quanto antes, especialmente para datas concorridas. Trabalhamos com agenda limitada por data (apenas um evento por dia), garantindo exclusividade e atenção total a cada evento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O formato é DJ e sax ou apenas sax?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O projeto une DJ e saxofone, criando uma experiência musical versátil e elegante. Em formatos específicos, como cerimônias, o sax pode ser integrado a outras formações musicais conforme o perfil do evento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A curadoria musical é personalizada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Trabalhamos com curadoria musical personalizada, desenvolvida de acordo com o estilo do evento, o perfil do público e cada momento da celebração."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona a estrutura de som e produção técnica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trabalhamos em parceria com uma empresa especializada em produção de eventos, responsável por som, iluminação, painel de LED, palco e toda a estrutura técnica necessária."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais são as formas de pagamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trabalhamos com reserva formalizada em contrato mediante sinal e o restante parcelado até a data do evento via Pix ou transferência bancária, além de aceitar cartão de crédito."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Preload critical LCP visuals -->
+  <link rel="preload" as="image" href="assets/images/video-poster.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/reedech-logo-branco.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/images/hero-baile.webp" type="image/webp" media="(min-width: 769px)">
+
+  <!-- Non-blocking Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  </noscript>
+
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
@@ -31,9 +190,12 @@
     <div class="container header-inner">
       <a href="#topo" class="brand" aria-label="Reedech DJ Sax - Página inicial">
         <img
-          src="assets/images/reedech-logo-branco-4000px.png"
+          src="assets/images/reedech-logo-branco.webp"
           alt="Reedech DJ Sax"
           class="header-logo-img"
+          width="480"
+          height="129"
+          decoding="async"
         >
       </a>
 
@@ -80,18 +242,21 @@
           muted
           loop
           playsinline
-          preload="auto"
-          poster="assets/images/hero-baile.jpg"
+          webkit-playsinline
+          preload="metadata"
+          poster="assets/images/video-poster.webp"
+          data-src-mobile="assets/videos/video-site-mobile.mp4"
+          data-src-desktop="assets/videos/video-site-pagina.mp4"
         >
+          <source src="assets/videos/video-site-mobile.mp4" type="video/mp4" media="(max-width: 768px)">
           <source src="assets/videos/video-site-pagina.mp4" type="video/mp4">
         </video>
-        <canvas class="hero-amber-canvas" id="hero-amber-canvas"></canvas>
         <div class="hero-amber-scrim"></div>
       </div>
 
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="eyebrow-row reveal">
+          <div class="eyebrow-row">
             <span class="mono-tag">LIVE SAX EXPERIENCE</span>
             <span class="status-pill">
               <span class="pulse-dot" aria-hidden="true"></span>
@@ -99,29 +264,29 @@
             </span>
           </div>
 
-          <h1 class="hero-title reveal">
+          <h1 class="hero-title">
             Transforme o seu momento em uma <em>experiência única.</em>
           </h1>
 
-          <p class="hero-quote reveal">
+          <p class="hero-quote desktop-only">
             “Momentos marcantes exigem mais do que música. Exigem sensibilidade, experiência e uma curadoria musical à altura do evento.”
           </p>
 
-          <p class="hero-sub reveal">
-            Música com assinatura, elegância e personalidade. A fusão entre discotecagem de alto padrão e saxofone ao vivo, desenhada sob medida para cada capítulo da sua celebração.
+          <p class="hero-sub">
+            DJ e saxofone ao vivo com curadoria sob medida para casamentos e eventos de alto padrão.
           </p>
 
-          <div class="hero-cta-group reveal">
+          <div class="hero-cta-group">
             <a href="#agendar" class="btn btn-brass">
               <span>Solicitar Disponibilidade</span>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
-            <a href="#experiencias" class="btn btn-ghost">Explorar Formatos</a>
+            <a href="#experiencias" class="btn btn-ghost desktop-only-inline">Explorar Formatos</a>
           </div>
 
-          <dl class="hero-metrics reveal">
+          <dl class="hero-metrics desktop-only-grid">
             <div>
               <dt>Experiência</dt>
               <dd>+13 anos</dd>
@@ -137,18 +302,19 @@
           </dl>
         </div>
 
-        <div class="hero-visual reveal">
+        <div class="hero-visual">
           <div class="editorial-frame">
             <img
-              src="assets/images/hero-baile.jpg"
+              src="assets/images/hero-baile.webp"
               alt="Reedech DJ Sax tocando saxofone ao vivo na pista de dança de um casamento com efeitos de faíscas e convidados comemorando"
               class="hero-img"
               width="1280"
               height="720"
+              fetchpriority="high"
+              decoding="async"
             >
             <div class="frame-overlay" aria-hidden="true"></div>
 
-            <!-- Soundwave signature badge -->
             <div class="hero-floating-card">
               <div class="eq-bars" aria-hidden="true">
                 <span></span><span></span><span></span><span></span><span></span>
@@ -192,9 +358,9 @@
               <span class="mono-tag">01 / EXPERIÊNCIAS &amp; FORMATOS</span>
               <a href="#topo" class="btn-back" aria-label="Voltar para o topo">↑ Voltar</a>
             </div>
-            <h2 class="section-title">Curadoria musical criada <em>sob medida</em> para cada momento</h2>
+            <h2 class="section-title">Curadoria musical <em>sob medida</em></h2>
           </div>
-          <p class="section-lead">
+          <p class="section-lead desktop-only">
             Cada apresentação é pensada para valorizar o momento, o público e o espaço — com leitura de pista precisa, identidade e bom gosto.
           </p>
         </div>
@@ -204,19 +370,19 @@
           <div class="format-tabs" role="tablist" aria-label="Formatos de apresentação">
             <button class="format-tab is-active" type="button" role="tab" aria-selected="true" data-format="casamento">
               <span class="tab-index">01</span>
-              <span class="tab-label">Casamentos &amp; Cerimônias</span>
+              <span class="tab-label">Casamentos</span>
             </button>
             <button class="format-tab" type="button" role="tab" aria-selected="false" data-format="baile">
               <span class="tab-index">02</span>
-              <span class="tab-label">Live Sax Experience (Pista)</span>
+              <span class="tab-label">Live Sax (Pista)</span>
             </button>
             <button class="format-tab" type="button" role="tab" aria-selected="false" data-format="sunset">
               <span class="tab-index">03</span>
-              <span class="tab-label">Sunsets &amp; Hotéis de Luxo</span>
+              <span class="tab-label">Sunsets &amp; Hotéis</span>
             </button>
             <button class="format-tab" type="button" role="tab" aria-selected="false" data-format="corporativo">
               <span class="tab-index">04</span>
-              <span class="tab-label">Corporativos &amp; Privativos</span>
+              <span class="tab-label">Corporativos</span>
             </button>
           </div>
 
@@ -225,33 +391,41 @@
               <span class="mono-tag" id="format-tag">CERIMÔNIA &amp; RECEPÇÃO</span>
               <h3 id="format-title">Emoção do cortejo à última música da pista</h3>
               <p id="format-desc">
-                Do saxofone envolvente nas entradas da cerimônia até a transição sofisticada para o coquetel e a explosão da pista com DJ + sax ao vivo. Formações musicais completas disponíveis para cerimônias.
+                Do saxofone envolvente nas entradas da cerimônia até a explosão da pista com DJ + sax ao vivo.
               </p>
               <ul class="format-highlights" id="format-list">
                 <li>Entradas de cerimônia personalizadas com saxofone</li>
                 <li>Trilha elegante para recepção e jantar</li>
-                <li>Integração com outras formações musicais sob demanda</li>
+                <li>Integração com formações musicais sob demanda</li>
               </ul>
               <a href="#agendar" class="btn btn-brass btn-sm" id="format-cta" data-preset="Casamento Completo">
                 Consultar para Casamento
               </a>
             </div>
             <div class="format-panel-media">
-              <img src="assets/images/sobre-rodrigo.jpg" alt="Rodrigo tocando saxofone em ambiente acolhedor de recepção" id="format-img" loading="lazy">
+              <img
+                src="assets/images/sobre-rodrigo.webp"
+                alt="Rodrigo tocando saxofone em ambiente acolhedor de recepção"
+                id="format-img"
+                width="1200"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
             </div>
           </div>
         </div>
 
         <!-- 3 Pilares: Por que nos escolher -->
         <div class="pillars-header reveal">
-          <span class="mono-tag">POR QUE ESCOLHER A REEDECH</span>
+          <span class="mono-tag">DIFERENCIAIS REEDECH</span>
           <h3>Padrão elevado do planejamento ao último acorde</h3>
         </div>
 
         <div class="pillars-grid">
-          <article class="pillar-card reveal">
+          <article class="pillar-card reveal" data-stagger="1">
             <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                 <path d="M9 18V6L21 4V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                 <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.5"/>
                 <circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.5"/>
@@ -259,32 +433,32 @@
             </div>
             <h4>Experiência Musical</h4>
             <p>
-              A música conduz sentimentos e marca momentos. A união entre DJ e Sax cria conexões genuínas com o público e valoriza cada etapa do evento, trazendo intensidade, elegância e presença musical na medida certa.
+              A união entre DJ e Sax cria conexões genuínas com o público, trazendo intensidade, elegância e presença na medida certa.
             </p>
           </article>
 
-          <article class="pillar-card reveal">
+          <article class="pillar-card reveal" data-stagger="2">
             <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                 <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h4>Qualidade</h4>
+            <h4>Qualidade &amp; Curadoria</h4>
             <p>
-              Curadoria musical criteriosa, execução precisa e atenção aos detalhes. Tudo é pensado para entregar um padrão elevado, com repertório refinado e leitura cuidadosa do evento e dos convidados.
+              Repertório refinado, execução precisa e leitura cuidadosa do perfil de cada evento e dos convidados.
             </p>
           </article>
 
-          <article class="pillar-card reveal">
+          <article class="pillar-card reveal" data-stagger="3">
             <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                 <path d="M12 3L4 6.5V12C4 16.9 7.4 21.3 12 22.5C16.6 21.3 20 16.9 20 12V6.5L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
                 <path d="M9 12.2L11.2 14.4L15.5 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h4>Segurança pro seu Evento</h4>
+            <h4>Segurança &amp; Estrutura</h4>
             <p>
-              Planejamento, pontualidade, contrato claro e suporte técnico. Em parceria com empresa especializada em produção de eventos, oferecemos som, iluminação, painel de LED e palco para você ter tranquilidade total.
+              Contrato claro, pontualidade e parceria especializada para som, iluminação, painel de LED e palco completo.
             </p>
           </article>
         </div>
@@ -308,24 +482,24 @@
         </div>
 
         <div class="gallery-bento">
-          <figure class="gallery-item gallery-wide reveal">
-            <img src="assets/images/hero-baile.jpg" alt="Performance com saxofone iluminado e faíscas na pista de casamento" loading="lazy">
+          <figure class="gallery-item gallery-wide reveal" data-stagger="1">
+            <img src="assets/images/hero-baile.webp" alt="Performance com saxofone iluminado e faíscas na pista de casamento" width="1280" height="720" loading="lazy" decoding="async">
             <figcaption>
               <span class="mono-tag">LIVE SAX NA PISTA</span>
               <p>Interação direta com noivos e convidados no auge da festa</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-item reveal">
-            <img src="assets/images/sobre-rodrigo.jpg" alt="Rodrigo Sax DJ em apresentação intimista para recepção" loading="lazy">
+          <figure class="gallery-item reveal" data-stagger="2">
+            <img src="assets/images/sobre-rodrigo.webp" alt="Rodrigo Sax DJ em apresentação intimista para recepção" width="1200" height="675" loading="lazy" decoding="async">
             <figcaption>
               <span class="mono-tag">RECEPÇÃO &amp; LOUNGE</span>
               <p>Sofisticação acústica e proximidade com o público</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-item reveal">
-            <img src="assets/images/agenda-fama.jpg" alt="Rodrigo Santos com óculos luminosos em clima de festa" loading="lazy">
+          <figure class="gallery-item reveal" data-stagger="3">
+            <img src="assets/images/agenda-fama.webp" alt="Rodrigo Santos com óculos luminosos em clima de festa" width="1200" height="675" loading="lazy" decoding="async">
             <figcaption>
               <span class="mono-tag">SHOWTIME</span>
               <p>Presença de palco marcante para eventos de alto impacto</p>
@@ -340,10 +514,10 @@
       <div class="container about-grid">
         <div class="about-media reveal">
           <div class="about-photo-wrap">
-            <img src="assets/images/sobre-rodrigo.jpg" alt="Rodrigo Santos, conhecido como Rodrigo Sax DJ, tocando saxofone" loading="lazy">
+            <img src="assets/images/sobre-rodrigo.webp" alt="Rodrigo Santos, conhecido como Rodrigo Sax DJ, tocando saxofone" width="1200" height="675" loading="lazy" decoding="async">
           </div>
           <div class="about-brand-seal">
-            <img src="assets/images/logo-rodrigo.png" alt="Logo Rodrigo Sax DJ" loading="lazy">
+            <img src="assets/images/logo-rodrigo.webp" alt="Logo Rodrigo Sax DJ" width="360" height="149" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -352,19 +526,24 @@
             <span class="mono-tag">03 / QUEM SOU EU</span>
             <a href="#topo" class="btn-back" aria-label="Voltar para o topo">↑ Voltar</a>
           </div>
-          <h2 class="section-title">Rodrigo Santos — a mente e o sax por trás da <em>Reedech DJ Sax</em></h2>
+          <h2 class="section-title">Rodrigo Santos — por trás da <em>Reedech DJ Sax</em></h2>
 
           <p class="lead-p">
-            Com mais de <strong>13 anos de atuação</strong> no mercado de eventos, Rodrigo Santos — conhecido artisticamente como <strong>Rodrigo Sax DJ</strong> — construiu uma trajetória marcada por profissionalismo, organização e atenção aos detalhes.
+            Com mais de <strong>13 anos de atuação</strong> no mercado de eventos, Rodrigo Santos (<strong>Rodrigo Sax DJ</strong>) construiu uma trajetória marcada por profissionalismo, organização e curadoria personalizada.
           </p>
 
-          <p>
-            Seu trabalho é baseado em um repertório eclético e personalizado, desenvolvido de acordo com o perfil de cada evento, o público presente e a proposta do cliente. Essa versatilidade permite atender com excelência casamentos, hotéis de luxo, sunsets, eventos corporativos, festas privativas e celebrações exclusivas.
-          </p>
+          <div class="about-more" id="about-more">
+            <p>
+              Essa versatilidade permite atender com excelência casamentos, hotéis de luxo, sunsets, eventos corporativos e celebrações exclusivas.
+            </p>
+            <p>
+              Unindo saxofone e discotecagem — além de formações completas para cerimônias — o projeto <strong>Live Sax Experience</strong> entrega uma condução moderna, elegante e adaptável a cada evento.
+            </p>
+          </div>
 
-          <p>
-            Rodrigo atua em diferentes formatos, unindo saxofone e discotecagem, além de formações musicais completas para cerimônias. O projeto <strong>Live Sax Experience</strong> traduz essa proposta de forma moderna, elegante e totalmente adaptável a cada evento.
-          </p>
+          <button type="button" class="btn-read-more mobile-only" id="toggle-about" aria-expanded="false" aria-controls="about-more">
+            Ler história completa +
+          </button>
 
           <div class="social-inline">
             <a href="https://www.instagram.com/rodrigosax_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Rodrigo Sax DJ">Instagram</a>
@@ -384,106 +563,106 @@
               <span class="mono-tag">04 / CLIENTES REAIS</span>
               <a href="#topo" class="btn-back" aria-label="Voltar para o topo">↑ Voltar</a>
             </div>
-            <h2 class="section-title">Feedback de quem já viveu essa <em>experiência</em></h2>
+            <h2 class="section-title">Quem já viveu essa <em>experiência</em></h2>
           </div>
-          <p class="section-lead">
+          <p class="section-lead desktop-only">
             Mensagens reais enviadas por noivos e anfitriões após seus eventos. Clique em “Ver print original” para conferir o registro no WhatsApp.
           </p>
         </div>
 
         <div class="testimonials-grid">
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="1">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Muito obrigada por todo carinho com nossa playlist, e por ter abrilhantado nosso dia! Afinal, o sax dá toda uma vibe ao ambiente! Nosso casamento foi perfeito e você com certeza foi peça fundamental pra isso!
+              Muito obrigada por todo carinho com nossa playlist, e por ter abrilhantado nosso dia! Nosso casamento foi perfeito e você com certeza foi peça fundamental pra isso!
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Ornella</strong>
                 <span>Casamento</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-ornella.jpg" data-caption="Feedback real de Ornella via WhatsApp">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-ornella.webp" data-caption="Feedback real de Ornella via WhatsApp">
+                Ver print
               </button>
             </footer>
           </article>
 
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="2">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Foi maravilhoso seu trabalho, você fez com que nosso dia ficasse ainda mais especial. Amamos sua performance durante a cerimônia e mais ainda durante a recepção. Uma das nossas melhores escolhas foi ter tido você!
+              Amamos sua performance durante a cerimônia e mais ainda durante a recepção. Uma das nossas melhores escolhas foi ter tido você!
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Sandra e Bobby Riffler</strong>
                 <span>Casamento no Parazinho</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-sandra-bobby.jpg" data-caption="Feedback real de Sandra e Bobby Riffler">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-sandra-bobby.webp" data-caption="Feedback real de Sandra e Bobby Riffler">
+                Ver print
               </button>
             </footer>
           </article>
 
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="3">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Passando para parabenizar e agradecer por abrilhantar ainda mais nosso dia tão especial e mágico! Gratidão e que Deus abençoe ainda mais! Talento você tem de sobra.
+              Passando para parabenizar e agradecer por abrilhantar ainda mais nosso dia tão especial e mágico! Talento você tem de sobra.
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Bruna Fonteles</strong>
                 <span>Casamento</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-bruna.jpg" data-caption="Feedback real de Bruna Fonteles">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-bruna.webp" data-caption="Feedback real de Bruna Fonteles">
+                Ver print
               </button>
             </footer>
           </article>
 
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="1">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Quero agradecer por todo o seu trabalho e dedicação no nosso casamento!! Foi lindo! Todos adoraram sua apresentação no casamento!!
+              Quero agradecer por todo o seu trabalho e dedicação no nosso casamento!! Foi lindo! Todos adoraram sua apresentação!!
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Andréia Barros</strong>
                 <span>Casamento</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-andreia.jpg" data-caption="Feedback real de Andréia Barros">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-andreia.webp" data-caption="Feedback real de Andréia Barros">
+                Ver print
               </button>
             </footer>
           </article>
 
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="2">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Passando para agradecer pelo excelente trabalho que você realizou na minha cerimônia de casamento. Obrigada pelo comprometimento e pela responsabilidade desde o início. Saiu exatamente como a gente esperava.
+              Excelente trabalho na minha cerimônia de casamento. Obrigada pelo comprometimento desde o início. Saiu exatamente como esperávamos.
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Carol Bezerra</strong>
                 <span>Cerimônia de Casamento</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-carol.jpg" data-caption="Feedback real de Carol Bezerra">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-carol.webp" data-caption="Feedback real de Carol Bezerra">
+                Ver print
               </button>
             </footer>
           </article>
 
-          <article class="testimonial-card reveal">
+          <article class="testimonial-card reveal" data-stagger="3">
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="testimonial-text">
-              Cara, não tenho palavras para expressar o quanto foi emocionante todas as entradas pelo saxofone, eu sabia que não iria me arrepender! Muita gente pedindo teu Instagram.
+              Não tenho palavras para expressar o quanto foi emocionante todas as entradas pelo saxofone! Muita gente pedindo teu Instagram.
             </p>
             <footer class="testimonial-foot">
               <div>
                 <strong>Raul Ferreira</strong>
                 <span>Cerimônia • Entradas com Sax</span>
               </div>
-              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-raul.jpg" data-caption="Feedback real de Raul Ferreira">
-                Ver print original
+              <button type="button" class="btn-print" data-lightbox="assets/images/feedback-raul.webp" data-caption="Feedback real de Raul Ferreira">
+                Ver print
               </button>
             </footer>
           </article>
@@ -499,35 +678,41 @@
             <span class="mono-tag">05 / AGENDE UMA CONSULTA</span>
             <a href="#topo" class="btn-back" aria-label="Voltar para o topo">↑ Voltar</a>
           </div>
-          <h2 class="section-title">Reserve seu momento com <em>exclusividade de data</em></h2>
-          <p>
+          <h2 class="section-title">Reserve com <em>exclusividade de data</em></h2>
+          <p class="desktop-only">
             Trabalhamos com <strong>agenda limitada — apenas um evento por dia</strong> — para garantir dedicação total, pontualidade e uma curadoria musical exclusiva para a sua celebração.
           </p>
 
           <div class="booking-details">
             <div class="detail-item">
               <span class="mono-tag">ATENDIMENTO</span>
-              <strong>Segunda a Sexta • 08:00 às 17:30</strong>
+              <strong>Seg a Sex • 08:00 às 17:30</strong>
             </div>
             <div class="detail-item">
-              <span class="mono-tag">CONTATO DIRETO</span>
-              <strong>WhatsApp (88) 99331-3286</strong>
+              <span class="mono-tag">EXCLUSIVIDADE &amp; CONTATO</span>
+              <strong>1 evento/dia • <a href="tel:+5588993313286">(88) 99331-3286</a></strong>
             </div>
-            <div class="detail-item">
+            <div class="detail-item desktop-only">
               <span class="mono-tag">PAGAMENTO FACILITADO</span>
               <strong>Sinal na reserva + saldo parcelado via Pix, transferência ou cartão</strong>
             </div>
           </div>
 
           <div class="booking-photo">
-            <img src="assets/images/agenda-fama.jpg" alt="Rodrigo Sax DJ pronto para atender seu evento" loading="lazy">
+            <img src="assets/images/agenda-fama.webp" alt="Rodrigo Sax DJ pronto para atender seu evento" width="1200" height="675" loading="lazy" decoding="async">
           </div>
         </div>
 
-        <form class="booking-form reveal" id="whatsapp-form" novalidate>
+        <form
+          class="booking-form reveal"
+          id="whatsapp-form"
+          toolname="request_event_quote"
+          tooldescription="Consultar disponibilidade de data e orçamento personalizado com a Reedech DJ Sax via WhatsApp"
+          novalidate
+        >
           <div class="form-header">
             <h3>Consultar disponibilidade</h3>
-            <p>Preencha os dados abaixo para abrir o atendimento direto no WhatsApp com sua solicitação pronta.</p>
+            <p>Envie os dados do evento direto para o nosso WhatsApp.</p>
           </div>
 
           <div class="field">
@@ -567,9 +752,9 @@
             </div>
           </div>
 
-          <div class="field">
+          <div class="field desktop-only">
             <label for="ev-obs">Observações (opcional)</label>
-            <textarea id="ev-obs" name="obs" rows="3" placeholder="Conte um pouco sobre o estilo do evento ou músicas que não podem faltar..."></textarea>
+            <textarea id="ev-obs" name="obs" rows="2" placeholder="Estilo do evento ou músicas especiais..."></textarea>
           </div>
 
           <button type="submit" class="btn btn-brass btn-full">
@@ -592,22 +777,22 @@
             <span class="mono-tag">06 / DÚVIDAS FREQUENTES</span>
             <a href="#topo" class="btn-back" aria-label="Voltar para o topo">↑ Voltar</a>
           </div>
-          <h2 class="section-title">Tudo o que você precisa saber antes de <em>reservar</em></h2>
-          <p>
+          <h2 class="section-title">Perguntas antes de <em>reservar</em></h2>
+          <p class="desktop-only">
             Transparência desde o primeiro contato. Se ainda ficar alguma pergunta, fale diretamente comigo pelo WhatsApp.
           </p>
-          <a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20acabei%20de%20visitar%20o%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+          <a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20acabei%20de%20visitar%20o%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm desktop-only-inline">
             Tirar dúvida no WhatsApp
           </a>
         </div>
 
         <div class="faq-list reveal">
           <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="true">
+            <button class="faq-question" type="button" aria-expanded="false">
               <span>1. Com quanto tempo de antecedência devo entrar em contato?</span>
               <span class="faq-plus" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer">
+            <div class="faq-answer" hidden>
               <p>O ideal é o quanto antes, especialmente para datas concorridas. Trabalhamos com agenda limitada por data (apenas um evento por dia), garantindo exclusividade e atenção total a cada evento.</p>
             </div>
           </div>
@@ -691,21 +876,24 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img
-          src="assets/images/reedech-logo-branco-4000px.png"
+          src="assets/images/reedech-logo-branco.webp"
           alt="Reedech DJ Sax"
           class="footer-logo-img"
+          width="480"
+          height="129"
           loading="lazy"
+          decoding="async"
         >
-        <p>Live Sax Experience por Rodrigo Santos (Rodrigo Sax DJ). Música com assinatura, elegância e personalidade para eventos inesquecíveis.</p>
+        <p class="desktop-only">Live Sax Experience por Rodrigo Santos (Rodrigo Sax DJ). Música com assinatura, elegância e personalidade para eventos inesquecíveis.</p>
       </div>
 
-      <div class="footer-col">
-        <span class="mono-tag">NAVEGAÇÃO</span>
+      <div class="footer-col desktop-only">
+        <span class="mono-tag">INSTITUCIONAL</span>
         <ul>
           <li><a href="#experiencias">Experiências</a></li>
           <li><a href="#galeria">Galeria</a></li>
-          <li><a href="#sobre">Sobre Mim</a></li>
-          <li><a href="#depoimentos">Clientes</a></li>
+          <li><a href="/sobre.html">Sobre Mim</a></li>
+          <li><a href="/contato.html">Contato &amp; Preços</a></li>
           <li><a href="#duvidas">Dúvidas Frequentes</a></li>
         </ul>
       </div>
@@ -713,7 +901,8 @@
       <div class="footer-col">
         <span class="mono-tag">CONECTE-SE</span>
         <ul>
-          <li><a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20vim%20pelo%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer">WhatsApp (88) 99331-3286</a></li>
+          <li><a href="tel:+5588993313286">Tel: +55 (88) 99331-3286</a></li>
+          <li><a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20vim%20pelo%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer">WhatsApp Comercial</a></li>
           <li><a href="https://www.instagram.com/rodrigosax_/" target="_blank" rel="noopener noreferrer">Instagram @rodrigosax_</a></li>
           <li><a href="https://www.youtube.com/@rodrigosantossaxofonista" target="_blank" rel="noopener noreferrer">YouTube</a></li>
           <li><a href="https://www.facebook.com/rodrigo.santos.316907?locale=pt_BR" target="_blank" rel="noopener noreferrer">Facebook</a></li>
@@ -722,7 +911,7 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Reedech DJ Sax • Rodrigo Santos — Músico de Eventos. Todos os direitos reservados.</p>
+      <p>© <span id="year">2026</span> Reedech DJ Sax • <a href="/sobre.html">Sobre</a> • <a href="/contato.html">Contato</a> • <a href="/privacidade.html">Privacidade</a> • <a href="/termos.html">Termos</a></p>
       <a href="#topo" class="back-to-top">Voltar ao topo ↑</a>
     </div>
 
@@ -764,11 +953,9 @@
     <div class="lightbox-backdrop" data-close-lightbox></div>
     <div class="lightbox-dialog">
       <button type="button" class="lightbox-close" data-close-lightbox aria-label="Fechar visualização">×</button>
-      <img src="" alt="" id="lightbox-img">
+      <img src="" alt="" id="lightbox-img" width="585" height="585" decoding="async">
       <p id="lightbox-caption"></p>
     </div>
   </div>
-
-  <script src="js/main.js"></script>
 </body>
 </html>
