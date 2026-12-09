@@ -1,12 +1,13 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
   "schema_version": "1.0",
+  "protocolVersion": "2025-06-18",
   "name": "reedech-dj-sax",
   "version": "1.0.0",
   "title": "Reedech DJ Sax — Live Sax Experience",
   "description": "Serviços musicais de alto padrão unindo DJ e saxofone ao vivo por Rodrigo Santos para casamentos, cerimônias, hotéis de luxo, sunsets e eventos corporativos.",
   "endpoint": "https://reedech.com/mcp",
-  "url": "https://reedech.com/",
+  "url": "https://reedech.com/mcp",
   "homepage": "https://reedech.com/",
   "documentation": "https://reedech.com/llms.txt",
   "serverInfo": {
@@ -15,8 +16,15 @@
   },
   "transport": {
     "type": "streamable-http",
+    "url": "https://reedech.com/mcp",
     "endpoint": "https://reedech.com/mcp"
   },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://reedech.com/mcp"
+    }
+  ],
   "vendor": {
     "name": "Reedech DJ Sax (Rodrigo Santos)",
     "url": "https://reedech.com/",
