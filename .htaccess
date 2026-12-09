@@ -15,6 +15,12 @@ ErrorDocument 404 /404.html
   # Serve clean Markdown homepage when an AI agent requests Accept: text/markdown
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteRule ^$ /index.md [L]
+
+  # Clean standard English/Portuguese routes for About, Contact, Terms, and Privacy
+  RewriteRule ^about/?$ /sobre.html [L]
+  RewriteRule ^contact/?$ /contato.html [L]
+  RewriteRule ^terms/?$ /termos.html [L]
+  RewriteRule ^privacy/?$ /privacidade.html [L]
 </IfModule>
 
 <IfModule mod_mime.c>

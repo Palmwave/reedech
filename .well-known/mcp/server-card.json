@@ -1,58 +1,74 @@
 {
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
   "schema_version": "1.0",
   "name": "reedech-dj-sax",
+  "version": "1.0.0",
   "title": "Reedech DJ Sax — Live Sax Experience",
   "description": "Serviços musicais de alto padrão unindo DJ e saxofone ao vivo por Rodrigo Santos para casamentos, cerimônias, hotéis de luxo, sunsets e eventos corporativos.",
+  "endpoint": "https://reedech.com/mcp",
+  "url": "https://reedech.com/",
   "homepage": "https://reedech.com/",
   "documentation": "https://reedech.com/llms.txt",
+  "serverInfo": {
+    "name": "reedech-dj-sax",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://reedech.com/mcp"
+  },
   "vendor": {
     "name": "Reedech DJ Sax (Rodrigo Santos)",
     "url": "https://reedech.com/",
     "contact": "tel:+5588993313286"
   },
   "capabilities": {
-    "webmcp": true,
-    "resources": [
-      {
-        "uri": "https://reedech.com/llms.txt",
-        "name": "AI Summary (llms.txt)",
-        "mimeType": "text/markdown"
-      },
-      {
-        "uri": "https://reedech.com/index.md",
-        "name": "Homepage Markdown",
-        "mimeType": "text/markdown"
-      },
-      {
-        "uri": "https://reedech.com/sitemap.xml",
-        "name": "XML Sitemap",
-        "mimeType": "application/xml"
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "request_event_quote",
+      "description": "Gera um link direto de WhatsApp para consultar disponibilidade de data e orçamento personalizado com a Reedech DJ Sax.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "nome": { "type": "string", "description": "Nome do cliente ou casal" },
+          "tipo": { "type": "string", "description": "Tipo de evento" },
+          "data": { "type": "string", "description": "Data prevista (YYYY-MM-DD)" },
+          "formato": { "type": "string", "description": "Formato desejado" },
+          "local": { "type": "string", "description": "Cidade ou espaço do evento" }
+        },
+        "required": ["nome"]
       }
-    ],
-    "tools": [
-      {
-        "name": "request_event_quote",
-        "description": "Gera um link direto de WhatsApp para consultar disponibilidade de data e orçamento personalizado com a Reedech DJ Sax.",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "nome": { "type": "string", "description": "Nome do cliente ou casal" },
-            "tipo": { "type": "string", "description": "Tipo de evento (Casamento Completo, Cerimônia de Casamento, Sunset / Hotel de Luxo, Evento Corporativo, Festa Privativa)" },
-            "data": { "type": "string", "description": "Data prevista no formato YYYY-MM-DD" },
-            "formato": { "type": "string", "description": "Formato desejado (DJ + Saxofone ao Vivo, Cerimônia, ou Com Estrutura de Som/Luz/LED)" },
-            "local": { "type": "string", "description": "Cidade ou espaço do evento" }
-          },
-          "required": ["nome"]
-        }
-      },
-      {
-        "name": "get_service_catalog",
-        "description": "Retorna os formatos musicais, política de exclusividade (1 evento por dia), horários de atendimento e canais oficiais da Reedech DJ Sax.",
-        "inputSchema": {
-          "type": "object",
-          "properties": {}
-        }
+    },
+    {
+      "name": "get_service_catalog",
+      "description": "Retorna os formatos musicais, política de exclusividade (1 evento por dia), horários de atendimento e canais oficiais da Reedech DJ Sax.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
       }
-    ]
-  }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://reedech.com/llms.txt",
+      "name": "AI Summary (llms.txt)",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://reedech.com/index.md",
+      "name": "Homepage Markdown",
+      "mimeType": "text/markdown"
+    }
+  ]
 }

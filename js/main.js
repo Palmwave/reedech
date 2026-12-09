@@ -393,9 +393,9 @@
   /* ------------------------------------------------------------------------
      9. WebMCP Agent Interaction Registration (navigator.modelContext)
      ------------------------------------------------------------------------ */
-  if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
-    try {
-      navigator.modelContext.registerTool({
+  if (typeof navigator !== 'undefined' && navigator.modelContext) {
+    const webMcpTools = [
+      {
         name: 'get_service_catalog',
         description: 'Retorna formatos musicais, política de exclusividade e contatos oficiais da Reedech DJ Sax.',
         inputSchema: { type: 'object', properties: {} },
@@ -408,9 +408,8 @@
           exclusivity: 'Apenas 1 evento por dia',
           formats: Object.values(FORMATS).map((f) => ({ title: f.title, summary: f.desc })),
         }),
-      });
-
-      navigator.modelContext.registerTool({
+      },
+      {
         name: 'request_event_quote',
         description: 'Gera link de atendimento direto via WhatsApp para orçamento de evento com a Reedech DJ Sax.',
         inputSchema: {
@@ -433,12 +432,21 @@
             `• Formato: ${input.formato || 'DJ + Saxofone ao Vivo'}`,
             `• Local: ${input.local || 'A definir'}`,
           ].join('\n');
-          const whatsappUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(msg)}`;
-          return { whatsappUrl };
+          return {
+            whatsappUrl: `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(msg)}`,
+          };
         },
-      });
+      },
+    ];
+
+    try {
+      if (typeof navigator.modelContext.registerTool === 'function') {
+        webMcpTools.forEach((tool) => navigator.modelContext.registerTool(tool));
+      } else if (typeof navigator.modelContext.provideContext === 'function') {
+        navigator.modelContext.provideContext({ tools: webMcpTools });
+      }
     } catch (_) {
-      // Ignore if browser implements an earlier WebMCP draft signature
+      // Ignore draft WebMCP signature mismatches
     }
   }
 })();
