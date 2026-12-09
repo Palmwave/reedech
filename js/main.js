@@ -393,7 +393,7 @@
   /* ------------------------------------------------------------------------
      9. WebMCP Agent Interaction Registration (navigator.modelContext)
      ------------------------------------------------------------------------ */
-  if (typeof navigator !== 'undefined' && navigator.modelContext) {
+  if (!window.__reedechWebMcpRegistered && typeof navigator !== 'undefined' && navigator.modelContext) {
     const webMcpTools = [
       {
         name: 'get_service_catalog',

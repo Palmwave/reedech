@@ -953,5 +953,58 @@
       <p id="lightbox-caption"></p>
     </div>
   </div>
+
+  <script>
+    (function () {
+      if (window.__reedechWebMcpRegistered || typeof navigator === 'undefined' || !navigator.modelContext) return;
+      var tools = [
+        {
+          name: 'get_service_catalog',
+          description: 'Retorna formatos musicais, política de exclusividade e contatos oficiais da Reedech DJ Sax.',
+          inputSchema: { type: 'object', properties: {} },
+          execute: async function () {
+            return {
+              brand: 'Reedech DJ Sax',
+              artist: 'Rodrigo Santos (Rodrigo Sax DJ)',
+              phone: '+5588993313286',
+              whatsapp: 'https://api.whatsapp.com/send?phone=5588993313286',
+              hours: 'Segunda a Sexta, 08:00 às 17:30',
+              exclusivity: 'Apenas 1 evento por dia'
+            };
+          }
+        },
+        {
+          name: 'request_event_quote',
+          description: 'Gera link de atendimento direto via WhatsApp para orçamento de evento com a Reedech DJ Sax.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              nome: { type: 'string', description: 'Nome do cliente ou casal' },
+              tipo: { type: 'string', description: 'Tipo de evento' },
+              data: { type: 'string', description: 'Data prevista (YYYY-MM-DD)' },
+              formato: { type: 'string', description: 'Formato desejado' },
+              local: { type: 'string', description: 'Cidade ou local do evento' }
+            },
+            required: ['nome']
+          },
+          execute: async function (input) {
+            var msg = 'Olá Rodrigo! Consulta via agente no site Reedech DJ Sax: ' + (input && input.nome ? input.nome : '');
+            return {
+              whatsappUrl: 'https://api.whatsapp.com/send?phone=5588993313286&text=' + encodeURIComponent(msg)
+            };
+          }
+        }
+      ];
+      try {
+        if (typeof navigator.modelContext.registerTool === 'function') {
+          tools.forEach(function (t) { navigator.modelContext.registerTool(t); });
+          window.__reedechWebMcpRegistered = true;
+        } else if (typeof navigator.modelContext.provideContext === 'function') {
+          navigator.modelContext.provideContext({ tools: tools });
+          window.__reedechWebMcpRegistered = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
