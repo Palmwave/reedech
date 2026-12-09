@@ -7,10 +7,10 @@
   <meta name="description" content="Reedech DJ Sax por Rodrigo Santos: mais de 13 anos transformando casamentos, hotéis de luxo, sunsets e eventos corporativos em experiências musicais únicas com DJ e saxofone ao vivo.">
   <meta name="theme-color" content="#08080A">
 
-  <!-- Minimalist Saxophone Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon-sax.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+  <!-- Reedech R Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=4">
 
   <link rel="canonical" href="https://reedech.com/">
   <link rel="alternate" type="text/markdown" href="https://reedech.com/index.md" title="Reedech DJ Sax (Markdown)">
@@ -176,8 +176,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
   </noscript>
 
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=4">
+  <script src="js/main.js?v=4" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
@@ -238,19 +238,17 @@
         <video
           class="hero-bg-video"
           id="hero-video"
+          src="assets/videos/video-header.mp4"
           autoplay
           muted
           loop
           playsinline
           webkit-playsinline
-          preload="metadata"
+          disablepictureinpicture
+          disableremoteplayback
+          preload="auto"
           poster="assets/images/video-poster.webp"
-          data-src-mobile="assets/videos/video-site-mobile.mp4"
-          data-src-desktop="assets/videos/video-site-pagina.mp4"
-        >
-          <source src="assets/videos/video-site-mobile.mp4" type="video/mp4" media="(max-width: 768px)">
-          <source src="assets/videos/video-site-pagina.mp4" type="video/mp4">
-        </video>
+        ></video>
         <div class="hero-amber-scrim"></div>
       </div>
 
@@ -515,9 +513,6 @@
         <div class="about-media reveal">
           <div class="about-photo-wrap">
             <img src="assets/images/sobre-rodrigo.webp" alt="Rodrigo Santos, conhecido como Rodrigo Sax DJ, tocando saxofone" width="1200" height="675" loading="lazy" decoding="async">
-          </div>
-          <div class="about-brand-seal">
-            <img src="assets/images/logo-rodrigo.webp" alt="Logo Rodrigo Sax DJ" width="360" height="149" loading="lazy" decoding="async">
           </div>
         </div>
 
