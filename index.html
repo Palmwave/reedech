@@ -176,8 +176,9 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
   </noscript>
 
-  <link rel="stylesheet" href="css/styles.css?v=5">
-  <script src="js/main.js?v=5" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=6">
+  <script src="js/analytics.js?v=1" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
@@ -202,7 +203,7 @@
       <nav class="main-nav" aria-label="Navegação principal">
         <ul class="nav-list">
           <li><a href="#experiencias">Experiências</a></li>
-          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="/galeria">Galeria</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#depoimentos">Clientes</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
@@ -222,7 +223,7 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <nav aria-label="Navegação móvel">
         <a href="#experiencias">Experiências &amp; Formatos</a>
-        <a href="#galeria">Galeria</a>
+        <a href="/galeria">Galeria (Em Breve)</a>
         <a href="#sobre">Sobre Mim</a>
         <a href="#depoimentos">Clientes Reais</a>
         <a href="#duvidas">Dúvidas Frequentes</a>
@@ -776,7 +777,7 @@
           <p class="desktop-only">
             Transparência desde o primeiro contato. Se ainda ficar alguma pergunta, fale diretamente comigo pelo WhatsApp.
           </p>
-          <a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20acabei%20de%20visitar%20o%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm desktop-only-inline">
+          <a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20acabei%20de%20visitar%20o%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm desktop-only-inline" data-wa-placement="faq">
             Tirar dúvida no WhatsApp
           </a>
         </div>
@@ -886,7 +887,7 @@
         <span class="mono-tag">INSTITUCIONAL</span>
         <ul>
           <li><a href="#experiencias">Experiências</a></li>
-          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="/galeria">Galeria</a></li>
           <li><a href="/about">Sobre Mim</a></li>
           <li><a href="/contact">Contato &amp; Preços</a></li>
           <li><a href="/terms">Termos de Uso</a></li>
@@ -898,7 +899,7 @@
         <span class="mono-tag">CONECTE-SE</span>
         <ul>
           <li><a href="tel:+5588993313286">Tel: +55 (88) 99331-3286</a></li>
-          <li><a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20vim%20pelo%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer">WhatsApp Comercial</a></li>
+          <li><a href="https://api.whatsapp.com/send?phone=5588993313286&text=Oi%2C%20vim%20pelo%20site%20da%20Reedech%20DJ%20Sax%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" data-wa-placement="footer">WhatsApp Comercial</a></li>
           <li><a href="https://www.instagram.com/rodrigosax_/" target="_blank" rel="noopener noreferrer">Instagram @rodrigosax_</a></li>
           <li><a href="https://www.youtube.com/@rodrigosantossaxofonista" target="_blank" rel="noopener noreferrer">YouTube</a></li>
           <li><a href="https://www.facebook.com/rodrigo.santos.316907?locale=pt_BR" target="_blank" rel="noopener noreferrer">Facebook</a></li>
@@ -907,7 +908,7 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Reedech DJ Sax • <a href="/about">Sobre</a> • <a href="/contact">Contato</a> • <a href="/privacy">Privacidade</a> • <a href="/terms">Termos de Uso</a></p>
+      <p>© <span id="year">2026</span> Reedech DJ Sax • <a href="/about">Sobre</a> • <a href="/contact">Contato</a> • <a href="/privacy">Privacidade</a> • <a href="/terms">Termos</a> • <a href="#" data-manage-cookies>Cookies</a></p>
       <a href="#topo" class="back-to-top">Voltar ao topo ↑</a>
     </div>
 
@@ -935,6 +936,7 @@
     class="wa-float"
     target="_blank"
     rel="noopener noreferrer"
+    data-wa-placement="float"
     aria-label="Conversar pelo WhatsApp com Reedech DJ Sax"
   >
     <span class="wa-status" aria-hidden="true"></span>

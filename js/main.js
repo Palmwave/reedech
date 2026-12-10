@@ -137,6 +137,9 @@
         formatCta.textContent = data.cta;
         formatCta.dataset.preset = data.preset;
       }
+      if (typeof window.reedechTrack === 'function') {
+        window.reedechTrack('format_selected', { format_name: key });
+      }
     });
   });
 
@@ -167,13 +170,16 @@
   /* ------------------------------------------------------------------------
      4. FAQ Accordion
      ------------------------------------------------------------------------ */
-  document.querySelectorAll('.faq-question').forEach((btn) => {
+  document.querySelectorAll('.faq-question').forEach((btn, idx) => {
     btn.addEventListener('click', () => {
       const expanded = btn.getAttribute('aria-expanded') === 'true';
       const answer = btn.nextElementSibling;
       btn.setAttribute('aria-expanded', String(!expanded));
       if (answer) {
         answer.hidden = expanded;
+      }
+      if (!expanded && typeof window.reedechTrack === 'function') {
+        window.reedechTrack('faq_opened', { question_number: idx + 1 });
       }
     });
   });
@@ -207,6 +213,11 @@
       document.body.style.overflow = 'hidden';
       const closeBtn = lightbox.querySelector('.lightbox-close');
       if (closeBtn) closeBtn.focus();
+      if (typeof window.reedechTrack === 'function') {
+        window.reedechTrack('testimonial_print_viewed', {
+          client_category: btn.closest('.testimonial-card')?.querySelector('.testimonial-foot span')?.textContent || 'cliente',
+        });
+      }
     });
   });
 
@@ -264,12 +275,28 @@
       }
 
       const url = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(lines.join('\n'))}`;
+      if (typeof window.reedechTrack === 'function') {
+        window.reedechTrack('lead_form_submitted', {
+          event_type: tipo,
+          format: formato,
+        });
+      }
       if (formFeedback) {
         formFeedback.textContent = 'Abrindo conversa no WhatsApp com sua solicitação...';
       }
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   }
+
+  document.querySelectorAll('[data-wa-placement]').forEach((el) => {
+    el.addEventListener('click', () => {
+      if (typeof window.reedechTrack === 'function') {
+        window.reedechTrack('whatsapp_clicked', {
+          placement: el.dataset.waPlacement || 'link',
+        });
+      }
+    });
+  });
 
   /* ------------------------------------------------------------------------
      7. Header Scroll State + Reliable Mobile/Desktop Background Video

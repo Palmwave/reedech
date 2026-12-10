@@ -5,6 +5,7 @@
 ## Páginas Principais
 
 - [Página Inicial](https://reedech.com/): Apresentação completa do projeto Live Sax Experience, formatos de atuação, galeria, depoimentos reais de clientes e agendamento via WhatsApp.
+- [Galeria Oficial (Em Breve)](https://reedech.com/galeria): Página dedicada aos registros fotográficos de casamentos, cerimônias, sunsets e apresentações de Rodrigo Sax DJ.
 - [Versão Markdown da Página Inicial](https://reedech.com/index.md): Conteúdo integral estruturado em Markdown para leitura direta por agentes de IA.
 - [Sobre Rodrigo Santos](https://reedech.com/sobre.html): Biografia, trajetória de mais de 13 anos em eventos de alto padrão e proposta artística da Reedech DJ Sax.
 - [Contato e Orçamentos](https://reedech.com/contato.html): Canais diretos de atendimento, horários (Segunda a Sexta, 08:00 às 17:30), formas de pagamento e reserva de datas.

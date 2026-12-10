@@ -16,11 +16,13 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteRule ^$ /index.md [L]
 
-  # Clean standard English/Portuguese routes for About, Contact, Terms, and Privacy
+  # Clean standard English/Portuguese routes for About, Contact, Terms, Privacy, and Gallery
   RewriteRule ^about/?$ /sobre.html [L]
   RewriteRule ^contact/?$ /contato.html [L]
   RewriteRule ^terms/?$ /termos.html [L]
   RewriteRule ^privacy/?$ /privacidade.html [L]
+  RewriteRule ^galeria/?$ /galeria.html [L]
+  RewriteRule ^gallery/?$ /galeria.html [L]
 </IfModule>
 
 <IfModule mod_mime.c>
