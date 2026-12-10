@@ -60,6 +60,6 @@ Com mais de 13 anos de atuação no mercado de eventos, Rodrigo Santos — conhe
 - **Política de Privacidade**: https://reedech.com/privacidade.html
 - **Termos de Uso**: https://reedech.com/termos.html
 - **WhatsApp**: https://api.whatsapp.com/send?phone=5588993313286
-- **Instagram**: https://www.instagram.com/rodrigosax_/
+- **Instagram**: https://www.instagram.com/reedech_/
 - **YouTube**: https://www.youtube.com/@rodrigosantossaxofonista
 - **Facebook**: https://www.facebook.com/rodrigo.santos.316907
